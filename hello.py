@@ -1,4 +1,4 @@
- 
-# hello.py
+# hello.py (Modified)
 print("Hello, World!")
-print("This is a test for Machine Problem 2.")
+user_name = input("Please enter your name: ")
+print(f"Hello, {user_name}!")
