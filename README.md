@@ -1,2 +1,3 @@
 # GitHub-Intro
-Repository for learning Git/GitHub workflows.
+A simple repository for our GitHub collaboration activity.
+Edited by Jobelle Salvador as part of Step 4: Collaborating on GitHub.
